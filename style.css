@@ -8,6 +8,6 @@
 #savings figure>div:not(.rail){display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 #savings .rail{margin:.65rem 0 1.5rem;background:#e3eaf6;border-radius:6px;overflow:hidden}
 #savings .rail span{height:1.55rem;display:block;background:#7183a1;transform-origin:left}
-#savings .rail:last-of-type span{width:80%;background:#1241cf}
+#savings .rail:last-of-type span{width:60%;background:#1241cf}
 #savings figcaption{color:#1241cf;font-size:clamp(1.45rem,2.4vw,2.8rem);letter-spacing:-.04em}
 #work article:first-child h3{color:var(--blue)}
